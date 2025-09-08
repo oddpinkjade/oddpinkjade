@@ -21,7 +21,7 @@ Outside of coding, I love studying Japanese and watching <mark>**cats**</mark> à
   </a>
 
   <!-- GitHub (Another Account) -->
-  <a href="https://github.com/oddpinkjadeite">
+  <a href="https://github.com/cutehumanS2">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
   </a>
 </p>
